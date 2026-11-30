@@ -133,5 +133,20 @@
     "imagenAlt": "Francisco Vázquez en entrevista con Motivos",
     "youtubeId": "Jd3uys1WgdU",
     "spotifyUrl": null
+  },
+  {
+    "slug": "diana",
+    "numero": "10",
+    "temporada": "Temporada 01",
+    "fechaISO": "2026-11-29",
+    "fechaLegible": "29 de noviembre de 2026",
+    "categoria": "Familia & Educación",
+    "badge": "Diana",
+    "titulo": "\"De 10 hermanos, solo yo estudié. Lo hice por mi mamá\"",
+    "sinopsis": "Diana es la menor de diez hermanos y la única que llegó a la universidad. Hoy es abogada, escritora y madre, y todo lo que hace es en honor a su mamá, que nunca la dejó rendirse.",
+    "imagen": "/img/episodio-diana.jpg",
+    "imagenAlt": "Diana en entrevista con Motivos",
+    "youtubeId": "KzCerPhaZE4",
+    "spotifyUrl": null
   }
 ]
